@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: linear-gradient(to bottom right, #f88a9a, #a956ac, #7e3e9d);
+}
+.main-container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.top-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.container-1 {
+  height: 150px;
+  width: 180px;
+  display: flex;
+  background: linear-gradient(to bottom, #ffe83d, #fe9138, #f85b4d);
+}
+.Top-row-box {
+  height: 40px;
+  width: 40px;
+  background: linear-gradient(to top right, #35b0ff, #2476d0, #174291);
+}
+.container-2 {
+  height: 150px;
+  width: 180px;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(to bottom, #ffe83d, #fe9138, #f85b4d);
+}
+.container-3 {
+  height: 150px;
+  width: 180px;
+  display: flex;
+  justify-content: right;
+  background: linear-gradient(to bottom, #ffe83d, #fe9138, #f85b4d);
+}
+.container-4 {
+  height: 150px;
+  width: 180px;
+  display: flex;
+  justify-content: space-around;
+  background: linear-gradient(to bottom, #ffe83d, #fe9138, #f85b4d);
+}
+.container-5 {
+  height: 150px;
+  width: 180px;
+  display: flex;
+  justify-content: space-between;
+  background: linear-gradient(to bottom, #ffe83d, #fe9138, #f85b4d);
+}
+.container-6 {
+  height: 150px;
+  width: 180px;
+  display: flex;
+  justify-content: space-evenly;
+  background: linear-gradient(to bottom, #ffe83d, #fe9138, #f85b4d);
+}
+.container-7 {
+  height: 150px;
+  width: 180px;
+  display: flex;
+  background: linear-gradient(to bottom, #ffe83d, #fe9138, #f85b4d);
+}
+.bottom-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+.container-8 {
+  height: 150px;
+  width: 180px;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(to bottom, #ffe83d, #fe9138, #f85b4d);
+}
+.container-9 {
+  height: 150px;
+  width: 180px;
+  display: flex;
+  align-items: end;
+  background: linear-gradient(to bottom, #ffe83d, #fe9138, #f85b4d);
+}
+.container-10 {
+  height: 150px;
+  width: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to bottom, #ffe83d, #fe9138, #f85b4d);
+}
+.container-11 {
+  height: 150px;
+  width: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  background: linear-gradient(to bottom, #ffe83d, #fe9138, #f85b4d);
+}
